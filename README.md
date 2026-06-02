@@ -22,7 +22,7 @@ An AI-powered web application that analyzes chest X-ray images and predicts whet
 
 ### Home Page
 
-![Home Page](assets/home.png)
+![Home Page](assets/homepage.png)
 
 ### Prediction Result
 
